@@ -48,7 +48,7 @@ Este repositório acompanha minha transição de desenvolvedor front-end para a 
 - Rocketseat — Banco de Dados (PostgreSQL)
 - Rocketseat — Git e GitHub
 
-Exercícios e práticas soltas dos cursos ficam no repositório [`sandbox-dados`](https://github.com/KaueACLima/sandbox-dados) — este aqui é só a entrega final de cada etapa.
+Este repositório reúne só a entrega final de cada etapa. Os exercícios e as anotações dos cursos ficam em um caderno de estudos privado.
 
 ## 📝 Convenção de commits
 
